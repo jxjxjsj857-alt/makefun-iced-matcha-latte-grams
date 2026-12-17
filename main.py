@@ -1,0 +1,11 @@
+import os
+
+TEXT = "Perfect Iced Matcha Latte\n4g ceremonial matcha, 40g water, 150g cold milk, 10g honey or sugar, 100g ice.\n1. Sift matcha into a bowl. Add water at 75°C and whisk fast in a W motion for 20 seconds, until smooth and lightly frothy.\n2. Stir sweetener into milk until dissolved. Fill a glass with ice; pour in the milk.\n3. Pour matcha slowly over a spoon's back so it layers on top. Stir once before drinking.\nTip: 75°C, not boiling, keeps matcha sweet; 4g per 150g milk tastes vivid, not milky."
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(TEXT)
+
+if __name__ == "__main__":
+    main()
